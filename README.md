@@ -1,3 +1,9 @@
+## About this project
+
+Tray app to upload files by drag-and-drop and share them with an expiring download link, copied automatically to your clipboard. Built with TypeScript and Tauri, with chunked uploads for large files, upload history and background notifications.
+
+---
+
 # dstorage
 
 Um app de bandeja para mandar arquivos para a nuvem e compartilhar por link.
